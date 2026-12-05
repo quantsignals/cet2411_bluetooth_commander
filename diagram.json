@@ -36,21 +36,21 @@
       "id": "r1",
       "top": 186.35,
       "left": -96,
-      "attrs": { "value": "1000" }
+      "attrs": { "value": "220" }
     },
     {
       "type": "wokwi-resistor",
       "id": "r2",
       "top": 128.75,
       "left": -96,
-      "attrs": { "value": "1000" }
+      "attrs": { "value": "220" }
     },
     {
       "type": "wokwi-resistor",
       "id": "r3",
       "top": 71.15,
       "left": -96,
-      "attrs": { "value": "1000" }
+      "attrs": { "value": "220" }
     },
     {
       "type": "wokwi-pushbutton",
