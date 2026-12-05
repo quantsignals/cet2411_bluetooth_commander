@@ -9,12 +9,12 @@ Generate a **Pico 2 W** C++ project named **bluetooth_commander** in VS Code wit
 - `bluetooth_commander.cpp`
 - `btstack_config.h` and `microblue_profile.gatt`
 - `microblue.h`, `microblue.cpp`, `microblue_protocol.h`, and `microblue_protocol.cpp`
-- `timer.h` and `button.h` 
+- `timer.h`, `button.h`, `LED.h` and `potentiometer.h` 
 - `THIRD_PARTY_NOTICES.md`
 
 
 
-For Stage 1, open [City Tech BLE Connect](https://quantsignals.github.io/ble/) in Chrome or Edge. Connect to the Pico, subscribe to TX, and send `Hello Pico` to RX in **Plain text (HM-10)** mode. For Stage 2, disconnect the browser and follow the [MicroBlue phone setup](docs/MICROBLUE_SETUP.md).
+For Stage 1, open [City Tech BLE Connect](https://quantsignals.github.io/ble/) in Chrome or Edge. Connect to the Pico, subscribe to TX, and send `Hello Pico` to RX in **Plain text (HM-10)** mode. For Stage 2, disconnect the browser and follow the instructions on the slides on how to set up the MicroBlue app.
 
 ## Circuit
 
