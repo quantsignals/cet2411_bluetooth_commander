@@ -1,0 +1,5 @@
+# References and attribution
+
+- The [MicroBlue Arduino library v2.1.0](https://github.com/snappyxo/microblue-arduino/tree/4b11ec657eca07407572a68dab61f92df10c93ee) by A+ Mobile Solutions Inc. (MIT, copyright 2026) is the interoperability reference for BLE UUIDs, characteristics and framing. Week13 implements the protocol independently with BTstack.
+- The [Raspberry Pi Pico SDK 2.3.1](https://github.com/raspberrypi/pico-sdk/tree/2.3.1) provides the imported CMake bootstrap and the firmware's SDK, TinyUSB, CYW43 and BTstack dependencies. Their upstream license notices are in the SDK and its submodules. The [Pico SDK Bluetooth documentation](https://www.raspberrypi.com/documentation/pico-sdk/networking.html) links the supplemental BTstack license.
+- Course wiring, CMake extension settings and C++ hardware interfaces come from the CET 2411  projects provided by the author. 
